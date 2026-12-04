@@ -8,7 +8,7 @@
 }
 
 body{
-    
+
    font-family: 'Poppins', sans-serif;
 }
 
@@ -16,3 +16,19 @@ h1{
 
     font-family : 'Roboto Condensed', sans-serif;;
 }
+
+/*- Gris oscuro: `#303030`
+- Naranja vibrante: `#ff6309` (o `#e8631c`)
+- Blanco: `#ffffff`
+- Gris claro: `#e0e0e0`*/
+
+  header{
+
+    background-color:  #303030;
+    flex-direction: row;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    
+  }
