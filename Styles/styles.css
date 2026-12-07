@@ -1,9 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    line-height: 1.5;
 
 }
 
@@ -15,6 +16,14 @@ body{
 h1{
 
     font-family : 'Roboto Condensed', sans-serif;;
+}
+
+h2{
+
+   font-family: "Oswald", sans-serif;
+   text-transform: uppercase;
+
+
 }
 
 /*- Gris oscuro: `#303030`
@@ -68,6 +77,12 @@ h1{
     
   }
 
+  .boton:hover{
+
+  opacity: 0.85;
+  
+}
+
   .dance-tour{
 
     background-color: #ff6309;
@@ -82,6 +97,7 @@ h1{
     margin: 0 0 40px;
     color: #fff;
     font-size: 48px;
+    
 
   }
 
@@ -136,7 +152,7 @@ h1{
 }
 
 .pricing-card {
-  background-color: #e8631c;
+  background-color:#ff6309;
   padding: 60px 10px;
   width: 372px;
   border-radius: 5px;
@@ -157,10 +173,28 @@ h1{
   color: #fff;
   padding: 15px 0 ;
   margin-top: 30px;
+  cursor: pointer;
+}
+
+.boto:hover{
+
+  opacity: 0.85;
 
 }
 
 .ima{
 
   margin: 0 0 30px;
+}
+
+.pie{
+
+    background-color:#ff6309;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 80px;
+    color: #fff;
+
 }
